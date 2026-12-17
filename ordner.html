@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>CAMS – Berichtsordner auswählen</title>
+<style>[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0;background:#f4f8f7;color:#102d46;font:17px/1.5 system-ui,sans-serif}
+header{background:#102d46;color:white;padding:22px 6%;border-bottom:4px solid #35c2a8;letter-spacing:2px}
+main{max-width:620px;margin:2em auto;padding:0 6%;box-sizing:content-box}
+h1{font:normal clamp(26px,5vw,39px) Georgia,serif}label{display:block;font-weight:600;margin-top:1em}
+input,button{display:block;width:100%;padding:12px;border:1px solid #587380;border-radius:5px;font:inherit}
+button{background:#006958;color:white;cursor:pointer;margin-top:20px}
+button:disabled{background:#536975;cursor:default}aside{padding:14px;background:#dcefeb}a{color:#006958}
+</style>
+</head>
+<body>
+<header><b>CAMS</b> · Market Data</header>
+<main>
+<h1>Berichtsordner auswählen</h1>
+<p>Einmalige Einrichtung für den Betreiber. Verwende das Google-Konto des CAMS-Archivs. Wähle im Google-Dialog nur den Ordner <b>CAMS – Tagesberichte</b>. Die Auswahl gewährt der App Zugriff auf den ausgewählten Ordner.</p>
+<aside id="status" role="status">Die Einrichtung erfordert HTTPS und JavaScript.</aside>
+<button id="load" hidden>Google-Dienste laden</button>
+<section id="fields" hidden>
+<label for="client">OAuth-Client-ID der CAMS-Webanwendung</label>
+<input id="client" autocomplete="off" spellcheck="false" placeholder="…apps.googleusercontent.com">
+<label for="key">Für Google Picker eingeschränkter API-Schlüssel</label>
+<input type="password" id="key" autocomplete="off" spellcheck="false">
+<p>Kein Client-Secret, Passwort oder Refresh-Token eingeben.</p>
+<button id="openPicker">Mit Google anmelden und Ordner wählen</button>
+</section>
+<p><small>Erst nach Klick auf „Google-Dienste laden“ stellt dein Browser eine Verbindung zu Google her. Die Seite speichert die Eingaben nicht dauerhaft. <a href="datenschutz.html">Datenschutz</a></small></p>
+</main>
+<script src="ordner.js"></script>
+</body></html>
